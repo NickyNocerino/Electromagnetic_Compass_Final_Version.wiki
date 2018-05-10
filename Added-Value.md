@@ -13,4 +13,5 @@
 * Parsed HTML acquired using Beautiful Soup to single out desired information both from freegeoip.net and www.ngdc.noaa.gov/geomag-web (National Center For Environmental Information's database of magnetic declinations)
 * Optimized information retrieval so as to be able to be used in real time(<1 second delay) 
 # Other
-*wrote program to calculate necessary bearing to reach target based on current coordinate, target coordinates, and angle from north
+* wrote program to calculate necessary bearing to reach target based on current coordinate, target coordinates, and angle from north
+* Designed input system using potentiometer to allow user to dynamically change the target coordinates
