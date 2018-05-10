@@ -1,7 +1,7 @@
 # Electronic Compass Final Version Wiki
 Author: Nicky Nocerino
 
-<img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/20180508_231950.jpg" width="500">
+<img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/Pictures/20180508_231950.jpg" width="500">
 
 # Project Overview
 The goal of this project Is to create an programmable electronic compass that will always point at a target set of Lattitde/Longitude coordinates, which can be dynamically changed during run time. This is done by using the Xilinx PYNQ Board to control the Grove IMU 9DOF v2.0 chip and web scraping freegeoip.net and www.ngdc.noaa.gov/geomag-web/calculators/calculateDeclination to find the current board's current location and the magnetic declination of that location, based on IP address. The desired direction, current coordinates, and target coordinates are then conveyed to the user Via the Grove OLED.
@@ -18,7 +18,7 @@ The PYNQ board, due to its Python programming and overlay system which gives us 
  <img src="https://github.com/NickyNocerino/Electronic_Compass/blob/master/Images/grove.jpg" width="300">
 
 * Grove 1.8" OLED
-<img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/oled.png" width="300">
+<img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/Pictures/oled.png" width="300">
 
 * A working Ethernet connection
 
@@ -35,7 +35,7 @@ Utilizing the PYNQ Board's Python capabilities we are able to utilize  pre-exist
 
 For this project we are using the Grove 1.8" oled to display the data we are using and our calculated direction to target to the user. the oled was controlled by a PMod MicroBlaze which used I2C protocols to write to the screen. The oled was used to display the current coordinates, the target coordinates and the bearing necessary to get to the target.
 
- <img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/Pictures/20180508_232018.jpg" width="300">
+<img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/Pictures/20180508_232018.jpg" width="300">
 
 **4. Potentiometer**
 
