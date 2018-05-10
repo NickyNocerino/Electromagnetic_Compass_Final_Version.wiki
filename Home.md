@@ -35,7 +35,7 @@ Utilizing the PYNQ Board's Python capabilities we are able to utilize  pre-exist
 
 For this project we are using the Grove 1.8" oled to display the data we are using and our calculated direction to target to the user. the oled was controlled by a PMod MicroBlaze which used I2C protocols to write to the screen. The oled was used to display the current coordinates, the target coordinates and the bearing necessary to get to the target.
 
- <img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/20180508_232018.jpg" width="300">
+ <img src="https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/blob/master/Pictures/20180508_232018.jpg" width="300">
 
 **4. Potentiometer**
 
