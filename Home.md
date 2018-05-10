@@ -236,10 +236,13 @@ oled.clear()
 
 2. if you don't have Beautiful Soup installed on your PYNQ Board, install the Beautiful Soup Python Library, instructions for how to install this Library can be found [here](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 
-3. Assemble your circuit, images to help with setup can be found [here](https://github.com/NickyNocerino/Electronic_Compass/wiki/Set-up)
+3. Assemble your circuit, images to help with setup can be found [here](https://github.com/NickyNocerino/Electromagnetic_Compass_Final_Version/wiki/Set-up)
 
 4. Point the X-axis of your grove IMU's compass north, once you begin running the program you may move it, but in order to filter out magnetic interference an offset must be measured and stored.(If you are in an area with very low magnetic interference, or do not have an accurate way of determining north un-comment the last line of cell 2 to disable offset functinality)
 
 4. Run your desired build, being sure to run every cell in order, cells 1-9 are required for setup, and the program central loop is in cell 10
 
 5. Enjoy Your Compass!!!
+
+# Demo
+[Demo Video](https://www.youtube.com/watch?v=XeNwwH2Ln9U&t=6s)
